@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GT Holidays - Your Trusted Travel Partner</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2>GT Holidays</h2>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Explore the World with GT Holidays</h1>
+            <p>Your trusted travel partner for unforgettable journeys</p>
+            <div class="hero-buttons">
+                <a href="#packages" class="btn btn-primary">Explore Packages</a>
+                <a href="#contact" class="btn btn-secondary">Contact Us</a>
+            </div>
+        </div>
+        <div class="hero-slider">
+            <div class="slide active"></div>
+            <div class="slide"></div>
+            <div class="slide"></div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-box">
+                <h3>Plan Your Perfect Trip</h3>
+                <div class="search-form">
+                    <div class="search-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <input type="text" placeholder="Destination" id="destination">
+                    </div>
+                    <div class="search-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <input type="date" id="checkin">
+                    </div>
+                    <div class="search-item">
+                        <i class="fas fa-calendar-check"></i>
+                        <input type="date" id="checkout">
+                    </div>
+                    <div class="search-item">
+                        <i class="fas fa-users"></i>
+                        <select id="guests">
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4+ Guests</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary" onclick="searchPackages()">
+                        <i class="fas fa-search"></i> Search
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages">
+        <div class="container">
+            <div class="section-header">
+                <h2>Popular Tour Packages</h2>
+                <p>Discover amazing destinations with our carefully curated packages</p>
+            </div>
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="package-image" style="background-image: url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=600')">
+                        <span class="package-badge">Best Seller</span>
+                        <div class="package-price">₹45,999</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Swiss Alps Adventure</h3>
+                        <p class="package-location"><i class="fas fa-map-marker-alt"></i> Switzerland</p>
+                        <div class="package-details">
+                            <span><i class="fas fa-clock"></i> 7 Days</span>
+                            <span><i class="fas fa-users"></i> 2 Guests</span>
+                        </div>
+                        <p class="package-description">Experience the breathtaking beauty of the Swiss Alps with guided tours, luxury accommodations, and unforgettable experiences.</p>
+                        <button class="btn btn-outline" onclick="viewPackage('Swiss Alps Adventure')">View Details</button>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image" style="background-image: url('https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?w=600')">
+                        <span class="package-badge">Popular</span>
+                        <div class="package-price">₹32,999</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Bali Paradise</h3>
+                        <p class="package-location"><i class="fas fa-map-marker-alt"></i> Indonesia</p>
+                        <div class="package-details">
+                            <span><i class="fas fa-clock"></i> 5 Days</span>
+                            <span><i class="fas fa-users"></i> 2 Guests</span>
+                        </div>
+                        <p class="package-description">Relax on pristine beaches, explore ancient temples, and enjoy world-class hospitality in the Island of Gods.</p>
+                        <button class="btn btn-outline" onclick="viewPackage('Bali Paradise')">View Details</button>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image" style="background-image: url('https://images.unsplash.com/photo-1549144511-f099e773c147?w=600')">
+                        <span class="package-badge">New</span>
+                        <div class="package-price">₹28,999</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Dubai Extravaganza</h3>
+                        <p class="package-location"><i class="fas fa-map-marker-alt"></i> UAE</p>
+                        <div class="package-details">
+                            <span><i class="fas fa-clock"></i> 4 Days</span>
+                            <span><i class="fas fa-users"></i> 2 Guests</span>
+                        </div>
+                        <p class="package-description">Experience luxury like never before with skyscrapers, desert safaris, and world-class shopping in Dubai.</p>
+                        <button class="btn btn-outline" onclick="viewPackage('Dubai Extravaganza')">View Details</button>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image" style="background-image: url('https://images.unsplash.com/photo-1531590878845-12627191e687?w=600')">
+                        <span class="package-badge">Hot Deal</span>
+                        <div class="package-price">₹38,999</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Paris Romance</h3>
+                        <p class="package-location"><i class="fas fa-map-marker-alt"></i> France</p>
+                        <div class="package-details">
+                            <span><i class="fas fa-clock"></i> 6 Days</span>
+                            <span><i class="fas fa-users"></i> 2 Guests</span>
+                        </div>
+                        <p class="package-description">Fall in love with the City of Lights - Eiffel Tower, Louvre Museum, and romantic Seine River cruises.</p>
+                        <button class="btn btn-outline" onclick="viewPackage('Paris Romance')">View Details</button>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image" style="background-image: url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=600')">
+                        <span class="package-badge">Adventure</span>
+                        <div class="package-price">₹52,999</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>New Zealand Explorer</h3>
+                        <p class="package-location"><i class="fas fa-map-marker-alt"></i> New Zealand</p>
+                        <div class="package-details">
+                            <span><i class="fas fa-clock"></i> 10 Days</span>
+                            <span><i class="fas fa-users"></i> 2 Guests</span>
+                        </div>
+                        <p class="package-description">Adventure awaits in New Zealand with stunning landscapes, adventure sports, and unique wildlife encounters.</p>
+                        <button class="btn btn-outline" onclick="viewPackage('New Zealand Explorer')">View Details</button>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-image" style="background-image: url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600')">
+                        <span class="package-badge">Cultural</span>
+                        <div class="package-price">₹22,999</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Thailand Discovery</h3>
+                        <p class="package-location"><i class="fas fa-map-marker-alt"></i> Thailand</p>
+                        <div class="package-details">
+                            <span><i class="fas fa-clock"></i> 5 Days</span>
+                            <span><i class="fas fa-users"></i> 2 Guests</span>
+                        </div>
+                        <p class="package-description">Discover the rich culture, delicious cuisine, and vibrant nightlife of Thailand's most beautiful destinations.</p>
+                        <button class="btn btn-outline" onclick="viewPackage('Thailand Discovery')">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Comprehensive travel solutions for all your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Airline Ticketing</h3>
+                    <p>Book domestic and international flights at the best prices with our expert travel consultants.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hotel"></i>
+                    </div>
+                    <h3>Hotel Reservations</h3>
+                    <p>Choose from a wide range of accommodations from budget-friendly to luxury resorts worldwide.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3>Customized Tours</h3>
+                    <p>Plan your dream vacation with personalized itineraries tailored to your preferences and budget.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <h3>Visa Assistance</h3>
+                    <p>Get expert help with visa applications, documentation, and processing for hassle-free travel.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3>Passport Services</h3>
+                    <p>Assistance with passport applications, renewals, and related documentation services.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Transportation</h3>
+                    <p>Airport transfers, car rentals, and local transportation services for your convenience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About GT Holidays</h2>
+                    <p>GT Holidays has been a trusted name in the travel industry for over two decades. We specialize in creating unforgettable travel experiences for our clients across the globe.</p>
+                    <p>Our team of experienced travel consultants is dedicated to providing personalized service, competitive pricing, and exceptional customer satisfaction. Whether you're planning a family vacation, honeymoon, business trip, or adventure getaway, we're here to make your travel dreams come true.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>20+</h3>
+                            <p>Years of Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50K+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100+</h3>
+                            <p>Destinations</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+                <p>Get in touch with us for any queries or bookings</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Head Office</h3>
+                            <p>123 Travel Street, City Center<br>Mumbai, Maharashtra 400001</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91 22 1234 5678<br>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@gtholidays.com<br>booking@gtholidays.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h3>Business Hours</h3>
+                            <p>Monday - Saturday: 9:00 AM - 7:00 PM<br>Sunday: 10:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm" onsubmit="submitForm(event)">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Your Phone" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Select Service</option>
+                                <option value="packages">Tour Packages</option>
+                                <option value="ticketing">Airline Ticketing</option>
+                                <option value="hotel">Hotel Booking</option>
+                                <option value="visa">Visa Assistance</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>GT Holidays</h3>
+                    <p>Your trusted travel partner for over 20 years. We make your travel dreams come true with personalized service and unbeatable prices.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Airline Ticketing</a></li>
+                        <li><a href="#">Hotel Reservations</a></li>
+                        <li><a href="#">Visa Assistance</a></li>
+                        <li><a href="#">Customized Tours</a></li>
+                        <li><a href="#">Travel Insurance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get updates on latest offers and packages</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Your Email">
+                        <button class="btn btn-primary">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 GT Holidays. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
